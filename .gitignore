@@ -1,0 +1,12 @@
+# local bot state (order counter, daily bank bookkeeping) — never committed
+.merapi-momentum-state.json
+*state*.json
+
+# secrets / environment
+.env
+.env.*
+
+# dependencies and build output
+node_modules/
+output/
+dist/
